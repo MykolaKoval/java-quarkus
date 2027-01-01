@@ -80,6 +80,7 @@ claude --settings '{"sandbox":{"enabled":false}}'
 |---|---|
 | `GET /` | `{"message": "Hello from java-quarkus"}` |
 | `GET /health` | `{"status": "ok", "uptime": 12.3}` |
+| `GET /timestamp` | `{"timestamp": "2027-01-01T12:34:56.789Z"}` (ISO-8601, UTC) |
 | `GET /q/openapi` | OpenAPI специфікація |
 
 API навмисно мінімальний: без JWT і OpenTelemetry. Для реального сервісу додай `quarkus-smallrye-jwt` і `quarkus-opentelemetry`.
