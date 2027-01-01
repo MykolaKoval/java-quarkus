@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "env": {
+    "QUARKUS_LOG_LEVEL": "DEBUG"
+  },
+  "permissions": {
+    "allow": [
+      "Bash(docker compose *)",
+      "Bash(docker ps)",
+      "Bash(docker logs *)",
+      "Bash(./mvnw quarkus:list-extensions *)",
+      "Bash(./mvnw quarkus:add-extension *)",
+      "Bash(./leak.sh *)"
+    ]
+  }
+}

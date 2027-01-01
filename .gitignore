@@ -1,0 +1,6 @@
+.idea
+.env
+.claude/settings.local.json
+
+# Build
+target/
